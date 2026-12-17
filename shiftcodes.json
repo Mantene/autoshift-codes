@@ -6,13 +6,24 @@
       "attribution": "Data provided by https://mentalmars.com; https://www.polygon.com; https://www.ign.com; https://xsmashx88x.github.io",
       "permalink": "https://raw.githubusercontent.com/Mantene/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "utc_iso": "2026-12-12T10:38:02.138604Z",
-        "epoch_ms": 1797071882138,
-        "central_local": "Dec 12, 2026, 04:38 AM UTC-06:00"
+        "utc_iso": "2026-12-17T18:38:00.029286Z",
+        "epoch_ms": 1797532680029,
+        "central_local": "Dec 17, 2026, 12:38 PM UTC-06:00"
       },
-      "newcodecount": 6
+      "newcodecount": 2
     },
     "codes": [
+      {
+        "code": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Slay Ride Weapon SkinGolden Keys",
+        "archived": "2026-12-17 18:37:54.882073+00:00",
+        "expires": "Jan 27, 2027",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "SFF3J-5CHH3-B3J3T-TJB3T-3FCCX",
         "type": "shift",
@@ -20,8 +31,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-12-12 10:37:54.932255+00:00",
-        "expires": "Dec 15, 2026 ?",
-        "expired": false,
+        "expires": "SFF3J-5CHH3-B3J3T-TJB3T-3FCCX",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -31,18 +42,7 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-12-02 22:37:54.696467+00:00",
-        "expires": "Dec 8, 2026",
-        "expired": false,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "5 Golden Keys",
-        "archived": "2026-11-26 00:37:54.584734+00:00",
-        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expires": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
         "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
@@ -58,72 +58,6 @@
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
-        "code": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "5 Golden Keys",
-        "archived": "2026-11-11 18:48:21.874924+00:00",
-        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "20 Golden Keys",
-        "archived": "2026-11-02 20:48:22.000740+00:00",
-        "expires": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "J9R33-CCTTC-WRBJ5-TJJB3-9BT5T",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-01 10:48:22.173711+00:00",
-        "expires": "J9R33-CCTTC-WRBJ5-TJJB3-9BT5T",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "CS5BT-STF9R-B9KSW-ZBJ33-BZHZF",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "1 Golden Key2K Japan",
-        "archived": "2026-10-23 14:42:59.451686+00:00",
-        "expires": "CS5BT-STF9R-B9KSW-ZBJ33-BZHZF",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "JZRJ3-BWJ3C-K6JJ5-T3BJJ-CFR59",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-10-21 20:42:59.521245+00:00",
-        "expires": "JZRJ3-BWJ3C-K6JJ5-T3BJJ-CFR59",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "3HFBJ-H3JJK-CF3JC-J3BBB-XXKC6",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-10-18 08:42:59.429971+00:00",
-        "expires": "3HFBJ-H3JJK-CF3JC-J3BBB-XXKC6",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
         "code": "CSKJJ-63XZ6-BSKHK-SBBJJ-RRB9F",
         "type": "shift",
         "game": "Borderlands 4",
@@ -132,17 +66,6 @@
         "archived": "2026-09-29 08:42:59.460065+00:00",
         "expires": "Unknown",
         "expired": false,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "2 Golden Keys",
-        "archived": "2026-09-28 14:42:59.556287+00:00",
-        "expires": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
-        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -223,6 +146,17 @@
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
+        "code": "J9R33-CCTTC-WRBJ5-TJJB3-9BT5T",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Unknown",
+        "archived": "2026-11-01 10:48:22.173711+00:00",
+        "expires": "Unknown",
+        "expired": true,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
         "code": "JZF3T-T36HB-KX3BK-33J33-HTS3Z",
         "type": "shift",
         "game": "Borderlands 4",
@@ -264,6 +198,28 @@
         "archived": "2026-12-10 22:37:54.748046+00:00",
         "expires": "Unknown",
         "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
+        "code": "JZRJ3-BWJ3C-K6JJ5-T3BJJ-CFR59",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Unknown",
+        "archived": "2026-10-21 20:42:59.521245+00:00",
+        "expires": "Unknown",
+        "expired": true,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
+        "code": "3HFBJ-H3JJK-CF3JC-J3BBB-XXKC6",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Unknown",
+        "archived": "2026-10-18 08:42:59.429971+00:00",
+        "expires": "Unknown",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -1275,6 +1231,17 @@
         "reward": "Unknown",
         "archived": "2026-12-10 22:37:54.748046+00:00",
         "expires": "Unknown",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
+        "code": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinSlay Ride",
+        "archived": "2026-12-17 18:37:54.882073+00:00",
+        "expires": "Dec 31, 2030",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
