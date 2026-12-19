@@ -6,13 +6,24 @@
       "attribution": "Data provided by https://mentalmars.com; https://www.polygon.com; https://www.ign.com; https://xsmashx88x.github.io",
       "permalink": "https://raw.githubusercontent.com/Mantene/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "utc_iso": "2026-12-17T22:37:58.978199Z",
-        "epoch_ms": 1797547078978,
-        "central_local": "Dec 17, 2026, 04:37 PM UTC-06:00"
+        "utc_iso": "2026-12-19T20:37:59.561510Z",
+        "epoch_ms": 1797712679561,
+        "central_local": "Dec 19, 2026, 02:37 PM UTC-06:00"
       },
-      "newcodecount": 6
+      "newcodecount": 2
     },
     "codes": [
+      {
+        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinLocal Flavor",
+        "archived": "2026-12-19 20:37:54.769885+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
         "type": "shift",
@@ -29,9 +40,9 @@
         "type": "shift",
         "game": "Borderlands 4",
         "platform": "universal",
-        "reward": "Slay Ride Weapon SkinGolden Keys",
+        "reward": "Weapon SkinBad Augury",
         "archived": "2026-12-17 18:37:54.882073+00:00",
-        "expires": "Jan 27, 2027",
+        "expires": "Dec 31, 2030",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
@@ -1246,11 +1257,22 @@
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
+        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinLocal Flavor",
+        "archived": "2026-12-19 20:37:54.769885+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
         "code": "3SFJT-SRZ5W-C6J3C-JTTBT-XCR3F",
         "type": "shift",
         "game": "Borderlands 4",
         "platform": "universal",
-        "reward": "Weapon SkinSlay Ride",
+        "reward": "Weapon SkinBad Augury",
         "archived": "2026-12-17 18:37:54.882073+00:00",
         "expires": "Dec 31, 2030",
         "expired": false,
