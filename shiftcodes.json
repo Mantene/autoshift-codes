@@ -6,13 +6,24 @@
       "attribution": "Data provided by https://mentalmars.com; https://www.polygon.com; https://www.ign.com; https://xsmashx88x.github.io",
       "permalink": "https://raw.githubusercontent.com/Mantene/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "utc_iso": "2026-12-21T20:38:00.640848Z",
-        "epoch_ms": 1797885480640,
-        "central_local": "Dec 21, 2026, 02:38 PM UTC-06:00"
+        "utc_iso": "2026-12-23T20:49:36.875200Z",
+        "epoch_ms": 1798058976875,
+        "central_local": "Dec 23, 2026, 02:49 PM UTC-06:00"
       },
       "newcodecount": 2
     },
     "codes": [
+      {
+        "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinElectric Etch",
+        "archived": "2026-12-23 20:49:31.125266+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
         "type": "shift",
@@ -1264,6 +1275,17 @@
         "reward": "Unknown",
         "archived": "2026-12-10 22:37:54.748046+00:00",
         "expires": "Unknown",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
+        "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "Weapon SkinElectric Etch",
+        "archived": "2026-12-23 20:49:31.125266+00:00",
+        "expires": "Dec 31, 2030",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
