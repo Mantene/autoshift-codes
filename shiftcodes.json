@@ -6,13 +6,24 @@
       "attribution": "Data provided by https://mentalmars.com; https://www.polygon.com; https://www.ign.com; https://xsmashx88x.github.io",
       "permalink": "https://raw.githubusercontent.com/Mantene/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "utc_iso": "2026-12-23T20:49:36.875200Z",
-        "epoch_ms": 1798058976875,
-        "central_local": "Dec 23, 2026, 02:49 PM UTC-06:00"
+        "utc_iso": "2026-12-24T10:49:38.081047Z",
+        "epoch_ms": 1798109378081,
+        "central_local": "Dec 24, 2026, 04:49 AM UTC-06:00"
       },
-      "newcodecount": 2
+      "newcodecount": 6
     },
     "codes": [
+      {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-24 10:49:31.327248+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
         "type": "shift",
@@ -1532,6 +1543,17 @@
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Borderlands: Game of the Year Edition",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-24 10:49:32.337909+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
+      },
+      {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
         "type": "shift",
         "game": "Borderlands: Game of the Year Edition",
@@ -2267,6 +2289,17 @@
         "expires": "Unknown",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
+      },
+      {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Borderlands 2",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-24 10:49:33.274160+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
@@ -4040,6 +4073,17 @@
         "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Borderlands 3",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-24 10:49:34.372578+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
+      },
+      {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
         "type": "shift",
         "game": "Borderlands 3",
@@ -4918,6 +4962,17 @@
         "expires": "Unknown",
         "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
+      },
+      {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Borderlands The Pre-Sequel",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-24 10:49:35.039225+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
@@ -6436,6 +6491,17 @@
         "expires": "Unknown",
         "expired": false,
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
+      },
+      {
+        "code": "SFFJJ-ZKH9J-JTJTB-BTJJT-FKTB6",
+        "type": "shift",
+        "game": "Tiny Tina's Wonderlands",
+        "platform": "universal",
+        "reward": "5 Skeleton Keys",
+        "archived": "2026-12-24 10:49:35.886224+00:00",
+        "expires": "Dec 29, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/"
       },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
